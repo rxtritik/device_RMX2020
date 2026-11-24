@@ -5,4 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/matrixx_RMX2020.mk
+    $(LOCAL_DIR)/alpha_RMX2020.mk

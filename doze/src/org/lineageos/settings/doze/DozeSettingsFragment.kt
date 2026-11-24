@@ -56,7 +56,6 @@ class DozeSettingsFragment : PreferenceFragment(), Preference.OnPreferenceChange
         }
 
         pickUpPreference = findPreference(Utils.GESTURE_PICK_UP_KEY)
-        pickUpPreference?.isEnabled = dozeEnabled
         pickUpPreference?.onPreferenceChangeListener = this
 
         // Hide AOD if not supported and set all its dependents otherwise
@@ -87,7 +86,6 @@ class DozeSettingsFragment : PreferenceFragment(), Preference.OnPreferenceChange
         }
 
         alwaysOnDisplayPreference.isEnabled = isChecked
-        pickUpPreference?.isEnabled = isChecked
     }
 
 }

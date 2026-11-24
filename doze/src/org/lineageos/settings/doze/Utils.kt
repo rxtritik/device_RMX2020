@@ -40,7 +40,7 @@ object Utils {
     }
 
     fun checkDozeService(context: Context) {
-        if (isDozeEnabled(context) && !isAlwaysOnEnabled(context) && areGesturesEnabled(context)) {
+        if ((isDozeEnabled(context) && !isAlwaysOnEnabled(context) && areGesturesEnabled(context)) || isPickUpSetToWake(context)) {
             startService(context)
         } else {
             stopService(context)
