@@ -12,18 +12,18 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 # Inherit from device makefile
 $(call inherit-product, device/realme/RMX2020/device.mk)
 
-# Inherit some common ResurrectedRemixOS stuff.
-$(call inherit-product, vendor/rr/config/common_full_phone.mk)
+# Inherit some common LightningOS stuff.
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Device identifier. This must come after all inclusions.
-PRODUCT_NAME := rr_RMX2020
+PRODUCT_NAME := lineage_RMX2020
 PRODUCT_DEVICE := RMX2020
 PRODUCT_BRAND := realme
 PRODUCT_MODEL := RMX2020
 PRODUCT_MANUFACTURER := realme
 
-# ResurrectedRemixOS flags
-RR_MAINTAINER := RXT
+# LightningOS flags
+LIGHTNINGOS_MAINTAINER := RxtHub
 WITH_GMS := false
 TARGET_SCREEN_WIDTH := 720
 TARGET_SCREEN_HEIGHT := 1560
@@ -40,8 +40,5 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 PRODUCT_GMS_CLIENTID_BASE := android-oppo
 
-PRODUCT_PROPERTY_OVERRIDES += \
-    ro.build.fingerprint=$(BuildFingerprint)
-
 # Private signing keys
-$(call inherit-product-if-exists, vendor/rr-priv/keys/keys.mk)
+$(call inherit-product-if-exists, vendor/lightning-priv/keys/keys.mk)
