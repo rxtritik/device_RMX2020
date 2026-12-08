@@ -1,8 +1,6 @@
-#
-# Copyright (C) 2018-2022 ArrowOS
-#
-# SPDX-License-Identifier: Apache-2.0
-#
-
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/alpha_RMX2020.mk
+    $(LOCAL_DIR)/rr_RMX2020.mk
+
+COMMON_LUNCH_CHOICES := \
+    rr_RMX2020-userdebug \
+    rr_RMX2020-eng

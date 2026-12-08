@@ -33,7 +33,7 @@ class DozeSettingsFragment : PreferenceFragment(), Preference.OnPreferenceChange
             AlertDialog.Builder(context)
                 .setTitle(R.string.doze_settings_help_title)
                 .setMessage(R.string.doze_settings_help_text)
-                .setNegativeButton(R.string.dialog_ok) { _, _ ->
+                .setNegativeButton(android.R.string.ok) { _: android.content.DialogInterface, _: Int ->
                     prefs.edit().putBoolean("first_help_shown", true).apply()
                 }
                 .show()

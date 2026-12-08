@@ -72,7 +72,7 @@ PRODUCT_PACKAGES += \
 
 # Configstore
 PRODUCT_PACKAGES += \
-    disable_configstore
+    
 
 # Display
 PRODUCT_PACKAGES += \
